@@ -11,10 +11,14 @@
             "id": "c797c4fd4b31ce51",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/tao/iron-marrow-site/content/200 Cast/Secus Pell.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Secus Pell"
             }
           }
         ],
@@ -188,7 +192,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 462.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -202,7 +206,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "53f301920b2a082b",
+  "active": "c797c4fd4b31ce51",
   "lastOpenFiles": [
     "300 Iron and Marrow Master rules/aa_Master_rules/3. Embracing the Abyss (Magic Mechanics).md",
     "300 Iron and Marrow Master rules/aa_Master_rules/11. The Meat (Player Characters).md",
