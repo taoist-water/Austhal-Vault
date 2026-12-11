@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "400 Meta/Framework - Session and Campaign Design.md",
+                "file": "300 Iron and Marrow Master rules/aa_Master_rules/9. Beasts Monsters Mutants (Bestiary).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Framework - Session and Campaign Design"
+              "title": "9. Beasts Monsters Mutants (Bestiary)"
             }
           }
         ],
@@ -87,7 +87,8 @@
               "title": "Longform"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -208,6 +209,8 @@
   },
   "active": "c797c4fd4b31ce51",
   "lastOpenFiles": [
+    "Claude outputs/Rules batch diff.md",
+    "400 Meta/Framework - Session and Campaign Design.md",
     "Claude outputs/Consolidation batch diff.md",
     "Claude outputs",
     "300 Iron and Marrow Master rules/aa_Master_rules/design-backlog.md",
@@ -234,8 +237,6 @@
     "200 Cast/204 Middle Class/Provost Halvard Stross.md",
     "200 Cast/204 Middle Class/Keeper Merrit Dray.md",
     "200 Cast/204 Middle Class/High Captain Marco.md",
-    "200 Cast/204 Middle Class/Jeerdan Darcy.md",
-    "200 Cast/204 Middle Class/Castellan Senna Cade.md",
     "300 Iron & Marrow Master rules/aa_Master_rules/A1. iron-marrow-character-sheet.pdf",
     "200 Cast/205 NPCs",
     "300 Iron & Marrow Master rules/aa_Master_rules/Claude outputs/worldbuilding-hags-wretches.diff",
