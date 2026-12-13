@@ -8,20 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c797c4fd4b31ce51",
+            "id": "a092d7b19c379692",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "300 Iron and Marrow Master rules/aa_Master_rules/9. Beasts Monsters Mutants (Bestiary).md",
+                "file": "300 Iron and Marrow Master rules/aa_Master_rules/1. Iron Core (Core Rules).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "9. Beasts Monsters Mutants (Bestiary)"
+              "title": "1. Iron Core (Core Rules)"
+            }
+          },
+          {
+            "id": "9a3de700c5d38749",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "300 Iron and Marrow Master rules/aa_Master_rules/6. The Marrow (Character Creation).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "6. The Marrow (Character Creation)"
             }
           }
         ],
+        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -87,8 +102,7 @@
               "title": "Longform"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -193,7 +207,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 462.5
+    "width": 462.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -207,20 +222,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "53f301920b2a082b",
+  "active": "9a3de700c5d38749",
   "lastOpenFiles": [
+    "300 Iron and Marrow Master rules/aa_Master_rules/1. Iron Core (Core Rules).md",
+    "300 Iron and Marrow Master rules/aa_Master_rules/6. The Marrow (Character Creation).md",
+    "300 Iron and Marrow Master rules/aa_Master_rules/2. Metal meet Flesh (Combat Mechanics).md",
+    "300 Iron and Marrow Master rules/aa_Master_rules/design-backlog.md",
+    "300 Iron and Marrow Master rules/aa_Master_rules/9. Beasts Monsters Mutants (Bestiary).md",
     "Claude outputs/Flat modifier note diff.md",
     "Claude outputs/Draw a Bead diff.md",
     "Claude outputs/Rules batch diff.md",
     "400 Meta/Framework - Session and Campaign Design.md",
     "Claude outputs/Consolidation batch diff.md",
     "Claude outputs",
-    "300 Iron and Marrow Master rules/aa_Master_rules/design-backlog.md",
-    "300 Iron and Marrow Master rules/aa_Master_rules/6. The Marrow (Character Creation).md",
     "300 Iron and Marrow Master rules/aa_Master_rules/4. Hardware (Equipment).md",
     "300 Iron and Marrow Master rules/aa_Master_rules/3. Embracing the Abyss (Magic Mechanics).md",
-    "300 Iron and Marrow Master rules/aa_Master_rules/2. Metal meet Flesh (Combat Mechanics).md",
-    "300 Iron and Marrow Master rules/aa_Master_rules/1. Iron Core (Core Rules).md",
     "The Powder Cousin — Five-Session Arc.md",
     "300 Iron and Marrow Master rules/aa_Master_rules/11. The Meat (Player Characters).md",
     "file:/home/tao/Documents/Iron & Marrow Rulebook/build/README.md",
@@ -228,7 +244,6 @@
     "100 Society/104 Cosmology/Cosmology - The Celestial Graveyard and The war of Creation.md",
     "000 Atlas/001 Regions and Continents/Duchy of De Vonce.md",
     "000 Atlas/001 Regions and Continents/Austhal.md",
-    "300 Iron and Marrow Master rules/aa_Master_rules/9. Beasts Monsters Mutants (Bestiary).md",
     "300 Iron and Marrow Master rules/aa_Master_rules/5. Iron World (Environmental rules).md",
     "400 Meta/Session Zero - Party Entry Points.md",
     "400 Meta/Templates/Template - Faction.md",
