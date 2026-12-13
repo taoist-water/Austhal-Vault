@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "300 Iron and Marrow Master rules/aa_Master_rules/5. Iron World (Environmental rules).md",
+                "file": "300 Iron and Marrow Master rules/aa_Master_rules/2. Metal meet Flesh (Combat Mechanics).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "5. Iron World (Environmental rules)"
+              "title": "2. Metal meet Flesh (Combat Mechanics)"
             }
           }
         ],
@@ -192,8 +192,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 462.5,
-    "collapsed": true
+    "width": 462.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,6 +208,7 @@
   },
   "active": "a092d7b19c379692",
   "lastOpenFiles": [
+    "300 Iron and Marrow Master rules/aa_Master_rules/5. Iron World (Environmental rules).md",
     "300 Iron and Marrow Master rules/aa_Master_rules/2. Metal meet Flesh (Combat Mechanics).md",
     "300 Iron and Marrow Master rules/aa_Master_rules/1. Iron Core (Core Rules).md",
     "300 Iron and Marrow Master rules/aa_Master_rules/6. The Marrow (Character Creation).md",
@@ -229,7 +229,6 @@
     "100 Society/104 Cosmology/Cosmology - The Celestial Graveyard and The war of Creation.md",
     "000 Atlas/001 Regions and Continents/Duchy of De Vonce.md",
     "000 Atlas/001 Regions and Continents/Austhal.md",
-    "300 Iron and Marrow Master rules/aa_Master_rules/5. Iron World (Environmental rules).md",
     "400 Meta/Session Zero - Party Entry Points.md",
     "400 Meta/Templates/Template - Faction.md",
     "400 Meta/Templates/Template - Location - Settlement.md",
