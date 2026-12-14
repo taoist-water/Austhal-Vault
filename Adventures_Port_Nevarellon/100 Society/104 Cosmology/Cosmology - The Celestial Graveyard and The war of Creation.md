@@ -9,8 +9,9 @@
 
 ## ☀️ The Sky of Remnants: Sun and Moons
 The celestial bodies drifting in the Void above the Great Disk are not astronomical spheres of gas or rock; they are the literal, glowing physical remains of the largest god-like entities.
-- **The Sun:** The brilliant, burning corpse of a primary Creator entity. Its light is a fading, radiating echo of the original infinite energy that powered the Sphere.
-- **The Moons:** The frozen, pale remnants of secondary entities. They are dead flesh drifting in the Void, and they still give off a faint glow of their own — which is why they remain visible when the sun has faded out of the sky. Their cycles cast shifting hues of light onto the Disk below.
+- **The Sun:** The brilliant, burning corpse of a primary Creator entity. Its light is a fading, radiating echo of the original infinite energy that powered the Sphere. It is the one Creator never Named, so it never split, and it still goes round on what is left of the Sphere's old course: **one great ring around the whole Disk**, turning a little every day, so that in each sixty-day sun-round its path traces the shape of the Sphere again *(the coast's side of this is in [[Framework - The Coastal Reckoning]])*.
+  - **The sun's night is the Quiet's.** By day the sun crosses over the Disk. At dusk it sets into **the Quiet's Deep**, the Hungry Grave's country, where things end. At the bottom of its round it passes **the turn**, the still point the Quiet kept in the Sphere. Then it rises, the way the dead rise, and comes back over the horizon out of **the Quiet's Reach**, the Rest's country. Every night the Quiet still does to the sun the work it did before the Naming: the moment at an end before a beginning.
+- **The Moons:** The frozen, pale remnants of secondary entities. They are dead flesh drifting in the Void, and they still give off a faint glow of their own — which is why they remain visible when the sun has gone down. Their cycles cast shifting hues of light onto the Disk below.
 
 ---
 
@@ -53,7 +54,7 @@ What an entity is depends on how much essence it holds. What shape it takes depe
 
 | Magnitude | What it is | Known examples |
 |---|---|---|
-| **Primary** | The makers of the Sphere itself | The Sun — the one Creator **never Named**. It was given no face, so it never split, and it burns whole |
+| **Primary** | The makers of the Sphere itself | The Sun — the one Creator **never Named**. It was given no face, so it never split, and it burns whole, still going round on the Sphere's old course |
 | **Great Named** | Creators whose essence settled as a Domain | The Mother, the Quiet, the Ebb, the Bastion, the Unmoving, the Plumb, the Two-Faced. *Not a closed list* |
 | **Lesser Named** | Secondary entities, and the vastest of the things made for the war | The three moons (Nyssaria, Ossuel, Cassivar); the war-made thing that came through at Corvus |
 | **Named things** | Anything mortals have named into identity since the Shattering | Thalass; and whatever the coast is naming now without knowing it |
@@ -102,6 +103,7 @@ Nobody runs this. In the Sphere, the Creators' functions turned together like th
    - **The verdict is always guilty.** The Plumb kept the Purge's list, and every mortal was on it. Every soul it measures, it condemns. The Tideways ignore the verdict and sort by weight anyway — by the soul's own hope and fear. **Only the souls that believe the verdict go where it sends them**, down into the Plumb's Deep.
 4. **The turn.** The **Quiet** was the still point where the old cycle closed and began again, and it is still trying to be that. Every soul passes through one moment in which nothing happens. Then the only beginning left to it begins: **it rises into the High Reach or sinks into the Undertow**, by its own weight, and comes to rest in the country of whichever Share it hoped for or feared most. A soul that hoped and feared no Share in particular drifts in the open layers.
    - **The Quiet keeps a place for its faithful.** A soul given to the Quiet may stay at the turn: neither rising nor sinking, held in the stillness, asked for nothing. It is the only rest in the Tideways that no Share owns.
+   - **The sun passes the same turn every night** (see *The Sky of Remnants*). The dead go through it once.
 
 **Those who interfere:**
 - **The Mother waits at the line.** She fed on those who loved her in life, and she is owed the rest of them. A soul she has fed on — every Weeper, everyone a Weeper healed — can be taken before it reaches the measure, and those souls do not go anywhere. They go into her.

@@ -14,6 +14,18 @@ Keep entries to one line where possible. This is a lookup tool, not a wiki — l
 
 ## 🔁 Retcon log
 
+### 2026-12-14 — The sun goes round
+- **The sun has an orbit** (TheTao). **Reverses** the Coastal Reckoning's "the sun does not move; it stops existing and exists again". It goes round the Disk on one ring: over the Disk by day, under the horizon by night. Dusk and dawn fall everywhere at once, and day and night are always equal.
+- **The sun-round.** The ring turns, and each sunrise comes up one sixtieth of the way further round the horizon. The sunrise circles the whole horizon in **60 days**. The Tidespoken chalk the day on the Sea-Wall free; the Guild sells bound tables, numbered from the first dawn of 0 A.A.; Twelgorn numbers from the dawn of the Binding. The turn-roll can't give it.
+- **Cloud hides the bearing, not the count.** A lost count comes back from one clear dawn against the fixed lights, or from reading the Pale Sister and the Slow Wound together (28 and 105 come round with the sun-round every 420 days).
+- **Shadowless days and long-shadow days** (TheTao: warmth follows the sun). Twice a sun-round, 30 days apart, the noon sun stands straight overhead: hot, and holy to the Zenith. Long-shadow days fall halfway between and are cool. Too short to be seasons; the moons still make winter.
+- **The Wound's Door** (coast) / **the God's Dawn** (Twelgorn): 840 is fourteen sun-rounds, so the first dawn of every Low Moons comes up out of the same quarter. **Tuwal Ghorun times every omen to a Low Moons** (TheTao), when the Binding is loosest.
+- **Kept:** the moons still cause the seasons and keep the calendar; overcast still means lost; no fixed east/west, no grid, no sun-facing land; hours by bell; "It comes back" stands, because nobody can say why it returns.
+- **Changed:** solar bearings exist for whoever keeps the sun-round. A sundial tells true only when turned to the day of the sun-round, and only the Guild makes those (TheTao). Twarde's and Vaelen's lines updated.
+- **Ground truth** (TheTao): the sun sets into **the Quiet's Deep** (the Hungry Grave's country), passes **the turn**, and rises out of **the Quiet's Reach** (the Rest's country). The Quiet still does its Sphere-work on the one Creator never Named, and the ring traces the Sphere's shape every sun-round. Celestial Graveyard, Tideways (*The sun's road*, plus a new open question).
+- **Dusk and dawn** (TheTao): twice a day the Tideways lie shallowest to the Quiet's Run, toward the Undertow at dusk and toward the Reach at dawn. The Ashen Veil keep their rites at those hours; which rite at which hour is still to be set. Inside an Unbroken place the sunrise never moves. Hearth and Threshold gains *Face the dawn* (useless, but legible) and *Not across dusk* (works).
+- The 2026-09-28 reason for the moons' own glow ("the sun ceases to exist at night") is superseded. The ruling stands: the moons glow with their own light.
+
 ### 2026-11-17 — Kilometres
 - **GM-facing measurements are now in kilometres** (TheTao). That covers the maps (`Maps/The Whispering Coast.html` and the Inkscape base), the distances note's pace table, the Whispering Coast and Austhal scale lines, and the tracker's tables. The 2026-11-13 entry below keeps its miles as history.
 - **In-world, the coast still says *miles*.** Notes in the people's voice keep the word: Valerius's "a mile across", the Foundry Slips' "quarter-mile" rope-walk, Jeerdan Darcy's "three hundred miles of road", the horse's "twenty miles further than you deserve". It's the period word, and nobody on the coast has heard of a kilometre.
@@ -581,7 +593,7 @@ The exiled royal children founded nothing; they bought asylum in the already-anc
 | Zafira Al Munn | Tuwal Ghorun | The Al Ghorun (she); former skilled slave and Iron-Burl factor who survived the Blessing; Reach-touched | N | The Twelgorn Kingdom; Name Tables #33 | Alive; no file |
 | The Unaging Heir *(name to be set)* | Exiled royal line | Child of the last King who fled at 0 A.A.; a partial Blessing stopped their ageing; claims to be no longer mortal, and so outside the King-Ban | N | The Twelgorn Kingdom | Alive. Palla and Tythius could recognise them on sight |
 | Morgran "Fin" Deep-Draught | Independent — Fenmouth | Dwarf, 112; marsh-guide; hag-made for love of a fey; the stilt-villages still call him Fin | N | Morgran the Abomination.md | Alive. Filename vs header name still differ |
-| Master Cartographer Vaelen | — | Quoted scholar-cartographer mapping a world with no solar bearings | — | Epigraphs; Coastal Reckoning | Quote-only |
+| Master Cartographer Vaelen | — | Quoted scholar-cartographer mapping a world where the sunrise circles the horizon | — | Epigraphs; Coastal Reckoning | Quote-only |
 | Archmage Vane | — | Practitioner from before living memory; *Archmage* a household vanity title; **Vane's Book**, the most-copied Grimoire, no two copies agree | — | Celestial Graveyard; Lore - Arcana | Quote-only. Identity open |
 | Halgrim the Unburied | Ubaraz (dead) | King of Ubaraz, three centuries dead; barrow above Sleetfall | Y (Bestiary) | Duchy of Stonereach; Playtest A5 | Undead |
 | Pike Ballard | — (Rusty Tankard) | Bare-knuckle fighter; went out after a barrow-wolf at Longbarrow | N | Bestiary epigraph; Lore - Lycanthropes; Name Tables T1 #8 | Unknown |
@@ -615,7 +627,7 @@ The exiled royal children founded nothing; they bought asylum in the already-anc
 | **The Plumb** *(GM-facing)* | The Creator behind the Domain of Law | Creator of the true line; named the Judge; fought for the Purge and kept its list; its current holds things to their record and takes whatever is not written down | Unknowingly, the Zenith | Celestial Graveyard; The Cult of the Zenith |
 | **The Ebb** *(GM-facing)* | The Creator behind the Domain of Sea & Storms | Creator of the going-out; sided with the Alliance and against the Unmoving; its current moves things on and takes whatever you hold | Unknowingly, the Tidespoken (as the Brine Mother) | Celestial Graveyard; The Tidespoken Clergy |
 | Thalass's Omen | Sea & Storms — Tidespoken | The rogue wave that broke a fleet of the last King's armada at the harbour mouth, in the final year of the Civil War | The Tidespoken Clergy | Religion; The Tidespoken Clergy |
-| The Sun | Corpse of a primary Creator | Ceases to exist at night and returns somewhere else; no solar bearings | — | Celestial Graveyard; Coastal Reckoning |
+| The Sun | Corpse of a primary Creator; never Named | Goes round the Disk on one ring; dusk and dawn fall everywhere at once; the sunrise circles the horizon in 60 days (**the sun-round**). **GM:** sets into the Quiet's Deep, passes the turn, rises out of the Quiet's Reach | — | Celestial Graveyard; Coastal Reckoning |
 | The Pale Sister (Nyssaria) · The Drowned Lamp (Ossuel) · The Slow Wound (Cassivar) | Moon-corpses; 28 / 40 / 105-day cycles; **their own glow** | Set the calendar, the tides and the Low Moons respectively; winter is their weight | — | Coastal Reckoning |
 | **The Three Shares** *(GM-facing)* | How every Great Named was split at the Shattering | Reach share (hope, its Reach) · Undertow share (fear, its Deep) · current (the Domain, its Run) | — | Celestial Graveyard (**NEW**) |
 | **The Going-Out** *(GM-facing)* | The passage of the dead | The Bastion's line → the Ebb's ferry (the Unmoving pulls back) → the Plumb's measure → the Quiet's turn → Reach or Undertow. The Mother and the Two-Faced interfere | — | Celestial Graveyard (**NEW**) |
@@ -733,6 +745,9 @@ The exiled royal children founded nothing; they bought asylum in the already-anc
 | Debt-Bond · Bond of Service | The coast's indenture instruments: debt converted to service · a term contract of service to a Landed patron | Law | — |
 | A.A. / turns / the Unwritten Day | Dating after the Accord; 13 × 28-day turns + one day outside the year | Coastal Reckoning | — |
 | The Low Moons | All three moons low every 840 days, for 9–12 nights; they "walk the year" | Coastal Reckoning; Celestial Graveyard | Switches statted (ruleset, 2026-10-11); hazards still `needs crunch` |
+| The sun-round · the day of the sun-round | The sunrise's 60-day circuit of the horizon · a day's place in it. Chalked free by the Tidespoken; sold bound by the Guild | Coastal Reckoning | — |
+| Shadowless day · long-shadow day | Noon sun straight overhead, hot, holy to the Zenith · noon sun low, cool. Each comes every 30 days, 15 apart | Coastal Reckoning; The Cult of the Zenith | — |
+| The Wound's Door · the God's Dawn | The quarter every Low Moons dawns from (coast · Twelgorn) | Coastal Reckoning; The Twelgorn Kingdom | — |
 | Winter Moons / the Opening / High Turns / Draw-Down | The four seasons | Coastal Reckoning | — |
 | Lastwater · Toll Amnesty · First Keel · Contract Bell | Water-price day · the Unwritten Day's unavoidable "mercy" · spring opener · countdown | Coastal Reckoning; Name Tables | — |
 | The Powder Edict | Fifth Edict of Armament; powder licensed by the Guild | Law | Flag for the rules side |

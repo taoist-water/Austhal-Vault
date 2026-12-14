@@ -84,6 +84,14 @@ Inland, there is no grave-keeper for weeks, so the family lays their own dead do
 A stockman who dies out in the open is buried where he fell, with flat stones laid across his chest *"so he can't sit up."*
 > **GM-facing — useless, edging into harmful.** A Wretch is the place holding on, not the body getting up, and the stones are no help (see [[Lore - Wretches]]). The harm is the first half of the custom. Burying a man on the very ground that killed him gives the place exactly what it wanted to keep. The Veil would carry him out, to fire or dry earth somewhere else.
 
+### Face the dawn
+Inland, the dead are laid with their feet toward that morning's sunrise, wherever it came up, *"so they rise with it."* The sunrise never comes up from the same quarter two days running, so an inland burial ground looks like a field of needles pointing every way. The coast's grave-keepers dig in straight rows and pay the sun no mind, and inland families who bury in a Veil ground have been known to come back and ask.
+> **GM-facing — useless, but legible.** The soul rises or sinks by its own weight, whichever way the feet point (see [[Cosmology - The Celestial Graveyard and The war of Creation#⛵ The Going-Out: What Happens to the Dead|The Going-Out]]). But a grave dug to the dawn records its own day: a Post-Walker who keeps the sun-round can read from the grave's line which day of the sun-round the body went in.
+
+### Not across dusk
+A grave is never left open across dusk. If the digging runs late, the hole is filled in empty, the body waits another night in the house, and the grave is dug again in the morning. *"Don't let the night in the hole,"* people say.
+> **GM-facing — works.** At dusk the Tideways lie shallowest to the Quiet's Run on the Undertow side, toward the Hungry Grave (see [[Cosmology - The Tideways]]). An open grave at dusk is the nearest thing on the Disk to an invitation. Nothing climbs out of it, but the Grave notices the place, and a place the Grave has noticed is quicker to keep its dead.
+
 ### Say them in
 Inland travellers carry a **name-cord**, knotted once for every homestead that has taken them in. At each door they give their name and where they are from, and the household says both back to them before anyone eats. A traveller who arrives with a long cord is trusted. One who arrives with none is asked why.
 > **GM-facing — works.** A mortal's anchor in the Tideways is their name, held by others: said, written, remembered (see [[Cosmology - The Tideways]]). Every homestead that says a traveller's name back is a rope holding them. It is the strongest custom on the coast and the cheapest, and the inland does it for strangers.

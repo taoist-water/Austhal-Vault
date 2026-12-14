@@ -11,7 +11,8 @@
 
 The calendar of the Whispering Coast. It exists because [[Religion - The Pagan Pantheon and the Faith Domains|the cults]] needed a year to hang their rites on, and because a setting where debts, tolls, writs, and contracts are the primary instruments of oppression cannot function without an agreed answer to *when is it due*.
 
-It is built from three things already in canon and invents no new cosmology:
+It is built from four things already in canon and invents no new cosmology:
+- The sun is the one Creator never Named, and it still goes round on one ring around the Disk *(`Cosmology - The Celestial Graveyard`)*
 - The moons are the corpses of secondary creator-entities, each carrying its own soft luminous glow *(`Cosmology - The Celestial Graveyard`)*
 - **The Low Moons** are a recurring, trackable alignment, not an omen *(same)*
 - **The Winter Moons** are a season, named for moons rather than for weather *(`The Inner Sea`)*
@@ -22,28 +23,40 @@ Canon had already decided the coast counts time by moons. This document does the
 
 ## ☀️ The Sky — What Actually Happens Up There
 
-**The sun does not move. It stops existing, and then it exists again.**
+**The sun goes round, and it never rises in the same place two days running.**
 
-It has no orbit, no arc, and no track. It fades out of material presence and fades back in, and **it does not return to the place it left.** Mortals do not know the mechanism — no living tradition on Austhal has the concept — and they do not need to, because what they observe is sufficient and unarguable: the light comes back somewhere else.
+It travels one great ring around the whole of the Disk: over it by day and under the horizon by night, half the round each. The Disk is flat, so all of it sees the same sun at the same time. **Dusk falls everywhere at once, and so does dawn**, and day and night are always the same length. *(Where the night half goes is ground truth: see [[Cosmology - The Celestial Graveyard and The war of Creation|the Celestial Graveyard]].)*
 
-Its **duration is regular**. Its **position is not**. That single asymmetry is what makes coastal civilisation possible and coastal navigation lethal.
+**The ring turns.** Each dawn the sun comes up a fixed step further round the horizon than the one before, **one sixtieth of the way round**, and it sets opposite the place it rose. In sixty days the sunrise has gone the whole way round the horizon and is back where it started. The coast calls this **the sun-round**, and a day's place in it is *the day of the sun-round*.
+
+Its **duration is regular**. Its **position moves**, at a rate anyone can measure and only navigators bother to keep. That is what makes coastal civilisation possible and coastal navigation lethal: the sun gives a bearing only to someone who knows which day of the sun-round it is.
+
+### Keeping the sun-round
+**Cloud does not lose the count.** Day and night come through the thickest overcast, so anyone keeping a log can go on counting. What cloud takes is the *bearing*: knowing the day of the sun-round is no use if you cannot see the sun. The [[The Tidespoken Clergy|Tidespoken]] chalk the day on the Sea-Wall every morning, free, and the Guild of Alchemists sells it bound, years ahead, for ships going out of sight of the Wall. The Council's turn-roll cannot give it, because sixty days does not divide into a turn. The Guild numbers its sun-round from the first dawn of 0 A.A.; Twelgorn numbers its own from the dawn of the Binding, so the two tables name the same day differently.
+
+**The count is lost** when the days are: a log gone down with a wreck, a fever, a cell, weeks in the marsh, a crossing where time ran strangely. There are two ways back:
+- **A clear dawn against the fixed lights.** The last of the lights and the first of the sun in one sky give the day exactly.
+- **The Sister and the Wound.** Read together, the Pale Sister's place in her 28 days and the Slow Wound's place in its 105 name the day of the sun-round, because the two cycles and the sun-round come round together every 420 days. The Slow Wound barely seems to move, and reading it to the day is a navigator's skill: most come within a day or two, and only a reckoner trusts the result.
+
+### High sun and long shadow
+The ring's path crosses straight over the coast twice in every sun-round. On those days, **shadowless days**, thirty days apart, the noon sun stands directly overhead, a plumb-line casts no shadow, and the day is hot. Halfway between, the ring runs side-on to the coast, the noon sun stays low, and the day is cool: **long-shadow days**. The coast feels this as a warm spell and a cool spell inside every turn. It is too short to be a season; the moons still make winter. The [[The Cult of the Zenith|Cult of the Zenith]] keeps the shadowless days holy.
 
 ### What this costs
 
 | Lost | Because | Consequence |
 |---|---|---|
-| **East, west, and every solar bearing** | The sun rises nowhere in particular | Cardinal direction is **stellar**, never solar |
-| **Sundials, solar noon, shadow-reckoning** | Shadows point somewhere different every day | Hours are kept by bell, water-clock, and candle — all of them owned by someone |
+| **A fixed east and west** | The sun rises from a different quarter every day | Cardinal direction is **stellar**, and solar only to someone who has kept the sun-round |
+| **Plain sundials and shadow-reckoning** | Shadows swing a sixtieth of the way round every day | Hours are kept by bell, water-clock, and candle — all of them owned by someone. A dial that tells true has to be turned to the day of the sun-round |
 | **Oriented architecture** | No fixed sun-side to build toward | Streets follow water and terrain. Port Nevarellon has no grid and never could |
-| **South-facing land** | Light arrives from everywhere across a season | No sun-facing vineyards, no favoured slopes. Terracing is about drainage alone |
+| **South-facing land** | Light arrives from every quarter in sixty days | No sun-facing vineyards, no favoured slopes. Terracing is about drainage alone |
 
 ### What remains
 
-**The moons rise and set.** Each dips below the horizon and climbs back over it on its own reliable schedule, each with its own soft glow. They are the only large moving objects in the sky that behave.
+**The moons rise and set.** Each dips below the horizon and climbs back over it on its own reliable schedule, each with its own soft glow. They keep the calendar. The sun-round is too short to hang a year on, and nobody keeps it but navigators, the Guild and the Tidespoken.
 
-**The scattered lights hold station.** When the sun has faded, the dark sky carries a scatter of small steady lights, called a dozen different things depending on who raised you. What they are is not known and not currently recorded. What matters is that **they do not move relative to one another**, and they are consistent enough to steer by. *(Naming deferred — see Open Questions.)*
+**The scattered lights hold station.** When the sun has gone down, the dark sky carries a scatter of small steady lights, called a dozen different things depending on who raised you. What they are is not known and not currently recorded. What matters is that **they do not move relative to one another**, and they are consistent enough to steer by. *(Naming deferred — see Open Questions.)*
 
-So: **the moons give you time, and the lights give you direction.** The sun gives you neither. It gives you warmth and the ability to see your hands, and it gives them back on no schedule anyone can defend.
+So: **the moons give you time, and the lights give you direction.** The sun gives you warmth, the ability to see your hands, and a bearing to anyone who knows the day of the sun-round, whenever it can be seen. On this coast, that is half the year.
 
 ### Why this makes the coast dangerous
 
@@ -52,15 +65,15 @@ Direction on Austhal requires a clear sky. Overcast means **lost** — not delay
 This is the structural reason that:
 - **Marsh-guides are a profession** rather than a convenience, and why hiring one at Fenmouth is legally mandated rather than merely sensible
 - **The [[Silted Marshes]] kill people who are not incompetent.** A shifting channel network with no directional reference under cloud is a maze that rearranges itself
-- **[[Captain Haren Twarde]] began as a conscripted navigator** and that was an elite technical post, not a menial one. Reading the fixed lights through broken cloud is a rare and valuable skill, and it is why she could take a ship
-- **Master Cartographer Vaelen's** work is genuinely hard. He is mapping a world with no solar reference, in which every bearing on every chart traces back to lights nobody can explain
+- **[[Captain Haren Twarde]] began as a conscripted navigator** and that was an elite technical post, not a menial one. Reading the fixed lights through broken cloud, and the Sister and the Wound when the log is gone, is a rare and valuable skill, and it is why she could take a ship
+- **Master Cartographer Vaelen's** work is genuinely hard. He is mapping a world where the sun's bearing changes every day, in which every bearing on every chart traces back to lights nobody can explain
 - **The Tidespoken tide-tables** are trusted over the Council's civil roll by every harbour pilot in the city. The clergy read the moons. The clerks read a calendar
 
 ### The theological weight
 
-The sun does not rise. **It comes back.**
+The coast has a saying for it: the sun does not rise. **It comes back.**
 
-To every faith on the coast, and to a great many people with no faith at all, this is the plain daily fact of existence: the light went out, and it was under no obligation to return, and it did. Nobody has ever been owed a morning. Fifty-eight years of Accord, a few centuries of settlement, and an entire dead pantheon rotting in the sky — and the reprieve has arrived every single time so far.
+To every faith on the coast, and to a great many people with no faith at all, this is the plain daily fact of existence: the light goes down into the dark under the world, and it comes back up out of it. Anyone who keeps the sun-round can say where it will rise. Nobody can say why it returns, and it was under no obligation to. Nobody has ever been owed a morning. Fifty-eight years of Accord, a few centuries of settlement, and an entire dead pantheon rotting in the sky — and the reprieve has arrived every single time so far.
 
 That is the setting's whole thesis, written into its physics. It is also why the **Low Moons** frighten people at a level below argument. For nine to twelve nights, the only things in the sky that have ever kept their promises are visibly behaving wrong.
 
@@ -68,7 +81,7 @@ That is the setting's whole thesis, written into its physics. It is also why the
 
 ## 🌑 The Problem the Moons Solve
 
-The Great Disk is flat. It has no axial tilt, no orbit, and no hemispheres. **There is no mechanism for seasons.** This is a genuine hole, and it has exactly one answer available that doesn't require new cosmology:
+The Great Disk is flat. It has no axial tilt, no orbit of its own, and no hemispheres, and the sun's ring gives every part of it the same half-day of light all year round; its warm and cool spells come and go inside a turn. **There is no mechanism for seasons.** This is a genuine hole, and it has exactly one answer available that doesn't require new cosmology:
 
 **The moons cause the seasons.** They are not lights. They are masses of dead god-flesh, and when they ride low and close they drag — on tide, on weather, on the thin unanchored energy still bleeding out of the wrack buried in the Slack Water. Winter is not a tilt. Winter is **weight**.
 
@@ -133,6 +146,8 @@ All three moons ride low together when their cycles align: **every 840 days — 
 
 `LCM(28, 40, 105) = 840`
 
+840 days is also exactly fourteen sun-rounds, so **the first dawn of every Low Moons comes up out of the same quarter of the sky.** Sailors call it **the Wound's Door**, after the Slow Wound. In Twelgorn it is *the God's Dawn*, because every omen Tuwal Ghorun has given came at a Low Moons (see [[The Twelgorn Kingdom]]).
+
 The alignment holds for **nine to twelve nights**, during which the effects already in canon apply: predators press, the dead do not stay down, Undertow-touched alchemical stock turns unstable, and **Brine-Fire** becomes something nobody sane keeps indoors. Sailors swear the monstrous peoples outside the walls grow restless too; that is rumour, and the GM's call. *(The Low Moons' switches are in the ruleset, GM Tools; alchemical failure rates and travel hazards are still `needs crunch`.)*
 
 **The important structural property: 30 turns does not divide into 13.** The Low Moons advance four turns through the calendar every cycle. They walk the year.
@@ -154,10 +169,10 @@ A generation can grow up having only known winter Low Moons and be genuinely unp
 
 | Body | What they compute | Their claim |
 |---|---|---|
-| **[[The Guild of Alchemists\|The Guild of Alchemists]]** | The Low Moons tables, reckoned in **days** | They must, for the Brine-Glow and Brine-Fire stock. The tables are their property and they sell access |
+| **[[The Guild of Alchemists\|The Guild of Alchemists]]** | The Low Moons tables and the sun-round, reckoned in **days** | They must, for the Brine-Glow and Brine-Fire stock. The tables are their property and they sell access; navigators buy the sun-round bound, years ahead |
 | **The [[Council of Five\|Council of Five]]** | The civil year, reckoned in **turns** | Contracts, tolls, writs, tariff dates. The Council's clerks publish the turn-roll |
-| **The Cult of the Zenith** | Nothing — and resents it | Holds that a reckoning is a legal instrument and therefore theirs. Has never been able to make that stick |
-| **The Tidespoken Clergy** | The Drowned Lamp's tide-tables | Dispute the Pale Sister's primacy outright. Every harbour pilot uses Tidespoken tables anyway |
+| **The Cult of the Zenith** | Nothing but its holy days, the shadowless ones — and resents it | Holds that a reckoning is a legal instrument and therefore theirs. Has never been able to make that stick |
+| **The Tidespoken Clergy** | The Drowned Lamp's tide-tables, and the day of the sun-round chalked on the Sea-Wall | Dispute the Pale Sister's primacy outright. Every harbour pilot uses Tidespoken tables anyway; both are free |
 
 **The five fields, applied to the calendar itself:**
 - **Chokepoint:** The day-count. Not grain, not water — the shared answer to *when*.
@@ -180,7 +195,7 @@ The King-Ban makes regnal dating illegal. The coast therefore counts from the on
 |---|---|---|
 | **A.A.** | Port Nevarellon, the Concord Road, all legal instruments | The merchant epoch. Universal in writing |
 | **House years** | The four surviving Duchies, informally | Counted from each house's founding. Never appears on paper, constantly appears in speech. A De Vonce steward saying "the year of the house" in front of a Council factor is making a point |
-| **Twelgorn reckoning** | The southern kingdom | Counts from **the Binding** of its god, centuries deeper. Twelgorn documents dated in years of the Binding are *legally unusable* on the coast, which is a diplomatic problem nobody has solved |
+| **Twelgorn reckoning** | The southern kingdom | Counts from **the Binding** of its god, centuries deeper. Twelgorn documents dated in years of the Binding are *legally unusable* on the coast, which is a diplomatic problem nobody has solved. Its sun-round is numbered from the dawn of the Binding too |
 
 **Fixed points on the A.A. scale:**
 

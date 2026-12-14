@@ -12,7 +12,7 @@
 - **Street Names:** the Guild. Its senior masters are **the Sealed**. Its nitre-diggers are **the saltpetre-men**, and nobody says that kindly.
 - **Type:** A cross-border chartered guild and trade-secret cartel. It keeps chapter-houses in every realm that buys its powder, and it has no capital.
 - **Port Nevarellon chapter:** a Layer 3 body with its hands on Layer 1 chokepoints. It has four sites in the city, and its nitre-yards outside the wall (see *The Powder Chain*):
-  - **The Chapter-House**, on the seaward edge of [[The High Quarter]]'s cliffs. It holds the licence office and the Guild court, and on its roof the **observatory and instrument room** where the Low Moons tables are reckoned (see [[Framework - The Coastal Reckoning]]).
+  - **The Chapter-House**, on the seaward edge of [[The High Quarter]]'s cliffs. It holds the licence office and the Guild court, and on its roof the **observatory and instrument room** where the Low Moons tables and the sun-round are reckoned and the Guild's dials are made (see [[Framework - The Coastal Reckoning]]).
   - **The Powder Hulk**, a dismasted hull moored in the outer harbour off the Sea-Wall, away from anything that burns. All legal powder in the city is stored here and comes ashore by the keg, under a Searcher's tally.
   - **[[The Brine-Glow Depot]]** in [[The Muddy Docks]], the lantern workshop.
   - **Licensed refineries** in [[The Foundry Slips]]. Some are the Guild's own; others are worked by licensees under Guild inspection.
@@ -62,6 +62,7 @@
 - **Light.** The [[The Brine-Glow Lanterns|Brine-Glow Lanterns]] are a massive municipal contract (see [[Port Nevarellon]]). The algae is harvested at **Saltlight** on the Shield Atolls and prepared at the Depot. Halcus Rive licenses every lantern.
 - **Brine-Fire.** Licensed stock only. Before every Low Moons the chapter performs **the Shuttering**: every measure of Brine-Fire in the city is sealed and logged until the moons rise again.
 - **The Low Moons tables.** Reckoned in days at the Chapter-House and sold. The Tidespoken give their warnings away free at the Sea-Wall, so the poor are warned last, but they are warned.
+- **The sun-round and the dials.** The Guild sells the sun-round bound, years ahead, to every navigator going out of sight of the Sea-Wall, where the Tidespoken chalk the day for nothing. Its **sun-dial** has a turning face, set each morning to the day of the sun-round. It is the only dial on the coast that tells true, only the Guild makes them, and every one sold is an hour the bell-keepers no longer own.
 - **Physic and glass.** Lenses ([[Lucia Marrenhal]]'s, at ruinous cost) and tinctures ([[High Arbiter Sevrin Kalder]]'s, which does not work). The Weeping Martyr's healers give theirs away below the toll-gates, and it does work — a grievance the Guild's physicians have never forgiven (see [[The Cult of the Weeping Martyr]]).
 - **Wrack-assay.** The licensed assay and working of wrack. This is the monopoly the Cobalt Feather's customers are paying to get around.
 

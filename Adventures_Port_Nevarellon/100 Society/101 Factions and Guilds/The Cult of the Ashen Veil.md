@@ -38,6 +38,7 @@
 - **The Long Carry** — into the Scar, where no lawful road runs: lay a Dust-Wretch down and carry the body out past the blight-line, to fire or dry earth. The Veil say every Carry finishes the work Maryn Aske went down to begin (see [[Duchy of Corvus]]).
 - **The Post-Walk** — a priest of the Veil and their acolytes, travelling the known world from grave to grave. Wherever a family buried its own without a keeper, the Post-Walkers give the rite at the graveside, write the name in the grave-book they carry, and cut **the feather-cut** into the post under the name: one slanting notch, like a falling feather. A Post-Walk can be gone for years. The Post-Walkers are fed at every door they pass, and the inland says it is bad luck to ask where they are going (see [[Lore - Hearth and Threshold]]).
 - **The grave-books.** Every burial is written down. They are the only count of the Un-Landed dead on the coast, and the Council has never asked to see them.
+- **First light and last light.** The Veil keep their rites at dawn and at dusk. *(Which rite at which hour, and what the Veil say of it, to be set.)*
 
 ---
 
@@ -46,6 +47,7 @@
 > **It sided with the Alliance**, and for the same reason as the Mother — self-interest — but without her appetite. The Sphere never ended anything; the mortal world does little else (see [[Cosmology - The Celestial Graveyard and The war of Creation]]).
 > **What the current does:** it ends what is already ending, gently. A fever breaks, a fight goes out of a room, a fire sinks down, and a place's grip on a Wretch lets go. It does not kill.
 > **What it takes: nothing.** It is the only current on the coast that asks no price of its faithful — no years, no doubt, no warmth. The Quiet has never needed anything from anyone. It only waits — and it **keeps a place for its faithful**. A Veil-priest who leans on it too long finds the fight going out of them at odd moments, and walks with their own end a little nearer than other people's. Nothing is taken. Something is simply expected.
+> **Dawn and dusk are the Quiet's hours.** Twice a day the sun passes through the Quiet's countries, and the Tideways lie shallowest to its Run: toward the Reach at dawn, toward the Undertow at dusk (see [[Cosmology - The Tideways]]). The Veil keep their rites at those hours because they always have.
 > **The Long Carry** works, and the Veil are half right about why. What the Scar kept was the death, not the soul: the thirst and the choking. The soul went on its Going-Out in 8 A.A., like every other. The Carry ends the place's grip, and the Hungry Grave loses what it was holding. The Wretch stops being thirsty. **As for the dead going up:** some rise and some sink, each by its own weight. The Veil's own faithful do neither. The Quiet keeps them at the turn (see [[Cosmology - The Celestial Graveyard and The war of Creation#⛵ The Going-Out: What Happens to the Dead|The Going-Out]]).
 > **Vael** was real, and he is the oldest paragon on the coast: a grave-keeper of the aftermath of the War of Creation, who buried what it left. His signs came over the Broken Ocean with the settlers (see [[History - The Broken Crown of Austhal]]).
 > **The Martyr.** The Veil's unease about the Weeping Martyr's elders is the current's. Those elders are kept past their ending by the Mother, and the Quiet feels them the way a grave-keeper feels a grave dug too shallow. The Veil have never said why, because they do not know (see [[The Cult of the Weeping Martyr]]).
@@ -86,6 +88,7 @@
 - **Ending effects:** breaking a fever, calming a fight, dampening a fire, laying a Wretch down. Where is the line between *ending what is already ending* and killing?
 - ~~**The Long Carry** against the Wretches' stat blocks: does a Wretch laid down where it died rise again, and when?~~ **Resolved** — it rises at the next Low Moons unless carried off its ground or given Last Rites (ruleset: Bestiary, *The Wretch*; GM Tools, *the Low Moons*).
 - ~~**No cost:** the Quiet's current takes nothing from the faithful. Check this against the balance of the other faiths' casting.~~ **Resolved 2026-10-11** — in the ruleset the Quiet's price is waiting, not taking (Domain Prices, *The Quiet Keeps a Place*).
+- **Dawn and dusk.** Does a Death Prayer at first or last light get anything for the Quiet's Run lying shallow? Not decided.
 - ~~**Faith-casting** under the Religion note's *Faith protects the mind; invoke the saint's deed* rule.~~ **Resolved** — Faith is borrowed authority, paid for in the body (ruleset, Embracing the Abyss, *Faith*).
 
 ---

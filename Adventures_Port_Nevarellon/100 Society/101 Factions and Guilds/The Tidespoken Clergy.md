@@ -47,7 +47,7 @@ In the last year of the Civil War, a fleet of the King's armada sortied from Por
 ## 🍲 Practice
 - **The kitchens.** Soup kitchens on the lower piers, fed by **the Mother's share** — one fish from every boat that lands at a Tidespoken pier. Nobody owns anything for keeps, so feeding the poor is just moving it along.
 - **The kitchen-truce.** No blade is drawn within sight of the pot. That is the "fragile peace between the gangs": every gang's hungry eat at the same kitchens.
-- **The tide-tables and the warning.** The Lamp-Readers watch the Drowned Lamp from the Sea-Wall and keep the tide-tables that every harbour pilot uses. Before each Low Moons they shout the warning from the Sea-Wall for free. The [[The Guild of Alchemists|Guild]] sells its tables; the Docks are warned at all only because the Tidespoken give theirs away.
+- **The tide-tables and the warning.** The Lamp-Readers watch the Drowned Lamp from the Sea-Wall and keep the tide-tables that every harbour pilot uses. Before each Low Moons they shout the warning from the Sea-Wall for free. The [[The Guild of Alchemists|Guild]] sells its tables; the Docks are warned at all only because the Tidespoken give theirs away. Every morning a Lamp-Reader also chalks **the day of the sun-round** on the Sea-Wall beside the tides, and any pilot can copy it for nothing (see [[Framework - The Coastal Reckoning]]).
 - **The rites:**
   - **Thalass's Count** — the year's drowned named aloud from the Sea-Wall. Nobody the sea takes goes unnamed.
   - **The Wave-Naming** — a destructive storm is formally named, and so acknowledged as sovereign.
