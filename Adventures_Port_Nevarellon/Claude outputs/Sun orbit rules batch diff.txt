@@ -1,0 +1,37 @@
+diff --git a/a/4. Hardware (Equipment).md b/b/4. Hardware (Equipment).md
+index f4cc961..e80edf0 100644
+--- a/a/4. Hardware (Equipment).md	
++++ b/b/4. Hardware (Equipment).md	
+@@ -224,7 +224,7 @@ Requires a weapon. Forged from iron worked pure of the impurities that make ordi
+- *Cold iron answers what is not wholly of this world by birth rather than by corruption — the Fey and their kin alone. Against **The Hag** and **The Hag Matriarch** (Bestiary) it does three jobs: the Bane above, stripping a **Glamour** on any hit, and refusing **Sister's Blood** — a Matriarch cannot pass a Cold Iron Wound to her coven.*
+
+**Dawn-Quenched Iron** (weapon add-on) — 40 sp | Rare
+Requires a weapon. Iron quenched at first light [-for-]{+on the+} nine [-consecutive dawns,-]{+dawns before a shadowless day,+} then worked [-while the metal still holds the warmth.-]{+at that day's noon, under a sun that casts no shadow.+}
+- **Effect:** Bane (Vampire) — see Bestiary: Creature Types. The wielder treats a Vampire target's Wound Threshold as 1 point lower.
+
+**Wyrmtooth** (weapon add-on) — 220 sp | Legendary, Commission-gated
+diff --git a/a/5. Iron World (Environmental rules).md b/b/5. Iron World (Environmental rules).md
+index ba06223..8b1902c 100644
+--- a/a/5. Iron World (Environmental rules).md	
++++ b/b/5. Iron World (Environmental rules).md	
+@@ -90,6 +90,8 @@ High Fantasy heroes journey across brutal landscapes. In this system, the enviro
+- *The Cost of Failure:* Failing a Hazard check inflicts 1d3 Locked Stress (or more, depending on severity).
+    
+- *The Death Spiral:* if a character's Stress limit is maxed out by a Hazard, any further Stress instantly converts into Wounds, at 2 Stress to 1 Wound (Iron Core, The Death Spiral). This means a character can literally freeze to death or die of exhaustion without ever taking a sword swing.
+
+{+- *Finding the Way:* Where the danger is getting lost — open water, the marshes, the featureless inland — the Hazard Check is Survival. A character who knows **the day of the sun-round** (Guild tables, the Sea-Wall chalk, or a log kept since) has **Advantage** on it while the sun can be seen. Under overcast no one does: cloud hides the bearing, not the day. A character who has lost the count can recover it on a clear night by reading the Pale Sister and the Slow Wound together: Survival vs TN 10. The GM rolls it in secret; a failure leaves the count a day or two out, and the character believes it.+}
+_______________________________________________________________________
+# The Hazard Roll (Trap Resolution)
+
+diff --git a/a/8. Manipulating The Void (Spells).md b/b/8. Manipulating The Void (Spells).md
+index 9d47184..e696159 100644
+--- a/a/8. Manipulating The Void (Spells).md	
++++ b/b/8. Manipulating The Void (Spells).md	
+@@ -2491,7 +2491,7 @@ Kaelen never got lost. She said the land only looks confusing to someone who has
+- **Duration:** Flowing — no additional Locked Stress cost; re-rolled once per hour of travel outside combat rather than per Activation (see The Unbroken Watch, Domain of Strategy). Drops on a Wound or Prone (per the Physical Anchor rule).
+
+**The Tithe Ladder:**
+- Pass: The party cannot lose the trail the Priest is following — Advantage on Survival[-or Navigation-] checks to stay the course, even through difficult [-conditions.-]{+conditions and under overcast.+}
+- Fail: As Pass, and the Priest gains 1 Encroachment.
+- Snake Eyes: The trail still holds, but convert the Locked Stress cost into an equal number of direct Wounds, reset Encroachment to 0.
+
