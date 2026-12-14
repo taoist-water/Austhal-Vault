@@ -1,0 +1,181 @@
+diff --git a/a/Cosmology - The Celestial Graveyard and The war of Creation.md b/b/Cosmology - The Celestial Graveyard and The war of Creation.md
+index 727a68f..cf6d4a4 100644
+--- a/a/Cosmology - The Celestial Graveyard and The war of Creation.md	
++++ b/b/Cosmology - The Celestial Graveyard and The war of Creation.md	
+@@ -9,8 +9,9 @@
+
+## ☀️ The Sky of Remnants: Sun and Moons
+The celestial bodies drifting in the Void above the Great Disk are not astronomical spheres of gas or rock; they are the literal, glowing physical remains of the largest god-like entities.
+- **The Sun:** The brilliant, burning corpse of a primary Creator entity. Its light is a fading, radiating echo of the original infinite energy that powered the Sphere. {+It is the one Creator never Named, so it never split, and it still goes round on what is left of the Sphere's old course: **one great ring around the whole Disk**, turning a little every day, so that in each sixty-day sun-round its path traces the shape of the Sphere again *(the coast's side of this is in [[Framework - The Coastal Reckoning]])*.+}
+{+  - **The sun's night is the Quiet's.** By day the sun crosses over the Disk. At dusk it sets into **the Quiet's Deep**, the Hungry Grave's country, where things end. At the bottom of its round it passes **the turn**, the still point the Quiet kept in the Sphere. Then it rises, the way the dead rise, and comes back over the horizon out of **the Quiet's Reach**, the Rest's country. Every night the Quiet still does to the sun the work it did before the Naming: the moment at an end before a beginning.+}
+- **The Moons:** The frozen, pale remnants of secondary entities. They are dead flesh drifting in the Void, and they still give off a faint glow of their own — which is why they remain visible when the sun has [-faded out of the sky.-]{+gone down.+} Their cycles cast shifting hues of light onto the Disk below.
+
+---
+
+@@ -53,7 +54,7 @@ What an entity is depends on how much essence it holds. What shape it takes depe
+
+| Magnitude | What it is | Known examples |
+|---|---|---|
+| **Primary** | The makers of the Sphere itself | The Sun — the one Creator **never Named**. It was given no face, so it never split, and it burns [-whole-]{+whole, still going round on the Sphere's old course+} |
+| **Great Named** | Creators whose essence settled as a Domain | The Mother, the Quiet, the Ebb, the Bastion, the Unmoving, the Plumb, the Two-Faced. *Not a closed list* |
+| **Lesser Named** | Secondary entities, and the vastest of the things made for the war | The three moons (Nyssaria, Ossuel, Cassivar); the war-made thing that came through at Corvus |
+| **Named things** | Anything mortals have named into identity since the Shattering | Thalass; and whatever the coast is naming now without knowing it |
+@@ -102,6 +103,7 @@ Nobody runs this. In the Sphere, the Creators' functions turned together like th
+   - **The verdict is always guilty.** The Plumb kept the Purge's list, and every mortal was on it. Every soul it measures, it condemns. The Tideways ignore the verdict and sort by weight anyway — by the soul's own hope and fear. **Only the souls that believe the verdict go where it sends them**, down into the Plumb's Deep.
+4. **The turn.** The **Quiet** was the still point where the old cycle closed and began again, and it is still trying to be that. Every soul passes through one moment in which nothing happens. Then the only beginning left to it begins: **it rises into the High Reach or sinks into the Undertow**, by its own weight, and comes to rest in the country of whichever Share it hoped for or feared most. A soul that hoped and feared no Share in particular drifts in the open layers.
+   - **The Quiet keeps a place for its faithful.** A soul given to the Quiet may stay at the turn: neither rising nor sinking, held in the stillness, asked for nothing. It is the only rest in the Tideways that no Share owns.
+   {+- **The sun passes the same turn every night** (see *The Sky of Remnants*). The dead go through it once.+}
+
+**Those who interfere:**
+- **The Mother waits at the line.** She fed on those who loved her in life, and she is owed the rest of them. A soul she has fed on — every Weeper, everyone a Weeper healed — can be taken before it reaches the measure, and those souls do not go anywhere. They go into her.
+diff --git a/a/Cosmology - The Tideways.md b/b/Cosmology - The Tideways.md
+index b90fd1b..8d648fa 100644
+--- a/a/Cosmology - The Tideways.md	
++++ b/b/Cosmology - The Tideways.md	
+@@ -29,6 +29,7 @@ The Tideways are one continuous body, not separate worlds: the **High Reach** ab
+- **The shallows.** Each layer is thinnest where it lies nearest the Disk. A crossing almost always lands in the shallows, and most of what comes up or down to the Disk comes from them. The shallows of the Reach are bright and unsettled; the shallows of the Undertow are cold and full of things that have not quite let go.
+- **The countries of the Shares.** Each Great Named left a Reach in the High Reach and a Deep in the Undertow (see *The Three Shares*). These are the nearest things the Tideways have to lands: the Mother's Reach is warm, lit and full of the loved; the Plumb's Deep is where the List is kept, and every name on it is read aloud forever.
+- **The Runs.** A Domain current runs through every layer between its Reach and its Deep. A Run is the one dependable road in the Tideways: follow the Ebb's Run down from the Sea-Wall and it will take you to the Drowning Deep, because that is where it goes. The Runs are also the road of the dead (see *The Going-Out*).
+{+- **The sun's road.** The sun is the one thing that goes through the Tideways every night and comes back. It sets into the Quiet's Deep, passes the turn, and rises out of the Quiet's Reach to the horizon (see the Celestial Graveyard, *The Sky of Remnants*). Up and down in the Tideways are depth, sorted by hope and fear, so the sun leaves the Undertow for the Reach at the turn the way a soul does.+}
+- **The open layers.** Between the Shares lies essence pulled by hope or fear that took no named shape. The dead who hoped for nothing in particular and feared nothing in particular drift here. It is the largest part of the Tideways, and the least mapped.
+- **The Wrecks.** The things the Weaponizers made for the war sank with the Undertow and did not dissolve. Where one of them lies, the Undertow takes its shape: a Wreck is a country built around a war-made thing that still has its orders. The thing that came through at Corvus came from a Wreck. So did whatever stands in the Fourth's circle of fire.
+- **The far Heights and the far bottom.** Nobody has reached either. The Ashen Veil's teaching that the dead "go up" imagines a top. The Undertow, the sailors say, has no floor: it just never lets go.
+@@ -92,6 +93,7 @@ The shapes an adventure into the Tideways can take, built only from what is alre
+- **The Unbroken places.** Is any known? Is the coast's one Unbroken place somewhere the players could find?
+- **Time.** Does a day in a Share's country last a day on the Disk?
+- **The moons.** Rumour only, or reachable?
+{+- **The sun's road.** The sun crosses the Quiet's Deep and Reach every night and comes back. Can anything follow it, and what does the turn do to a living mortal who does?+}
+
+---
+
+diff --git a/a/Framework - The Coastal Reckoning.md b/b/Framework - The Coastal Reckoning.md
+index 8abcc72..3d1ed05 100644
+--- a/a/Framework - The Coastal Reckoning.md	
++++ b/b/Framework - The Coastal Reckoning.md	
+@@ -11,7 +11,8 @@
+
+The calendar of the Whispering Coast. It exists because [[Religion - The Pagan Pantheon and the Faith Domains|the cults]] needed a year to hang their rites on, and because a setting where debts, tolls, writs, and contracts are the primary instruments of oppression cannot function without an agreed answer to *when is it due*.
+
+It is built from [-three-]{+four+} things already in canon and invents no new cosmology:
+{+- The sun is the one Creator never Named, and it still goes round on one ring around the Disk *(`Cosmology - The Celestial Graveyard`)*+}
+- The moons are the corpses of secondary creator-entities, each carrying its own soft luminous glow *(`Cosmology - The Celestial Graveyard`)*
+- **The Low Moons** are a recurring, trackable alignment, not an omen *(same)*
+- **The Winter Moons** are a season, named for moons rather than for weather *(`The Inner Sea`)*
+@@ -22,28 +23,33 @@ Canon had already decided the coast counts time by moons. This document does the
+
+## ☀️ The Sky — What Actually Happens Up There
+
+**The sun [-does not move. It stops existing,-]{+goes round,+} and[-then-] it [-exists again.**-]{+never rises in the same place two days running.**+}
+
+It [-has no orbit, no arc, and no track. It fades out-]{+travels one great ring around the whole+} of [-material presence and fades back in,-]{+the Disk: over it by day+} and [-**it does not return to-]{+under+} the [-place-]{+horizon by night, half the round each. The Disk is flat, so all of+} it [-left.** Mortals do not know-]{+sees+} the [-mechanism — no living tradition on Austhal has-]{+same sun at+} the [-concept —-]{+same time. **Dusk falls everywhere at once,+} and [-they do not need to, because what they observe is sufficient-]{+so does dawn**, and day+} and [-unarguable:-]{+night are always+} the [-light comes back somewhere else.-]{+same length. *(Where the night half goes is ground truth: see [[Cosmology - The Celestial Graveyard and The war of Creation|the Celestial Graveyard]].)*+}
+
+{+**The ring turns.** Each dawn the sun comes up a fixed step further round the horizon than the one before, **one sixtieth of the way round**, and it sets opposite the place it rose. In sixty days the sunrise has gone the whole way round the horizon and is back where it started. The coast calls this **the sun-round**, and a day's place in it is *the day of the sun-round*.+}
+
+Its **duration is regular**. Its **position [-is not**.-]{+moves**, at a rate anyone can measure and almost nobody keeps.+} That[-single asymmetry-] is what makes coastal civilisation possible and coastal navigation [-lethal.-]{+lethal: the sun gives a bearing only to someone who knows which day of the sun-round it is.+}
+
+{+### Keeping the sun-round+}
+{+Anyone who saw yesterday's sunrise knows where today's will be. After a week of cloud the reckoning is guesswork; after a fortnight it is gone, and the only way back is a clear dawn read against the fixed lights. The Guild of Alchemists reckons the sun-round in days alongside its Low Moons tables. The Council's turn-roll cannot give it, because sixty days does not divide into a turn.+}
+
+### What this costs
+
+| Lost | Because | Consequence |
+|---|---|---|
+| [-**East, west,-]{+**A fixed east+} and [-every solar bearing**-]{+west**+} | The sun rises [-nowhere in particular-]{+from a different quarter every day+} | Cardinal direction is **stellar**, [-never-]{+and+} solar {+only to someone who has kept the sun-round+} |
+| [-**Sundials, solar noon,-]{+**Plain sundials and+} shadow-reckoning** | Shadows [-point somewhere different-]{+swing a sixtieth of the way round+} every day | Hours are kept by bell, water-clock, and candle — all of them owned by [-someone-]{+someone. A dial that tells true has to be turned to the day of the sun-round+} |
+| **Oriented architecture** | No fixed sun-side to build toward | Streets follow water and terrain. Port Nevarellon has no grid and never could |
+| **South-facing land** | Light arrives from [-everywhere across a season-]{+every quarter in sixty days+} | No sun-facing vineyards, no favoured slopes. Terracing is about drainage alone |
+
+### What remains
+
+**The moons rise and set.** Each dips below the horizon and climbs back over it on its own reliable schedule, each with its own soft glow. They [-are-]{+keep+} the [-only large moving objects in-]{+calendar. The sun-round is too short to hang a year on, and nobody keeps it but navigators and+} the [-sky that behave.-]{+Guild.+}
+
+**The scattered lights hold station.** When the sun has [-faded,-]{+gone down,+} the dark sky carries a scatter of small steady lights, called a dozen different things depending on who raised you. What they are is not known and not currently recorded. What matters is that **they do not move relative to one another**, and they are consistent enough to steer by. *(Naming deferred — see Open Questions.)*
+
+So: **the moons give you time, and the lights give you direction.** The sun gives you[-neither. It gives you-] warmth and the ability to see your hands, and [-it gives them back on no schedule-]{+a bearing to+} anyone [-can defend.-]{+who has kept the sun-round. On a cloudy coast, that is almost no one.+}
+
+### Why this makes the coast dangerous
+
+@@ -52,15 +58,15 @@ Direction on Austhal requires a clear sky. Overcast means **lost** — not delay
+This is the structural reason that:
+- **Marsh-guides are a profession** rather than a convenience, and why hiring one at Fenmouth is legally mandated rather than merely sensible
+- **The [[Silted Marshes]] kill people who are not incompetent.** A shifting channel network with no directional reference under cloud is a maze that rearranges itself
+- **[[Captain Haren Twarde]] began as a conscripted navigator** and that was an elite technical post, not a menial one. Reading the fixed lights through broken [-cloud-]{+cloud, and keeping the sun-round through a week of it,+} is a rare and valuable skill, and it is why she could take a ship
+- **Master Cartographer Vaelen's** work is genuinely hard. He is mapping a world [-with no solar reference,-]{+where the sun's bearing changes every day,+} in which every bearing on every chart traces back to lights nobody can explain
+- **The Tidespoken tide-tables** are trusted over the Council's civil roll by every harbour pilot in the city. The clergy read the moons. The clerks read a calendar
+
+### The theological weight
+
+The {+coast has a saying for it: the+} sun does not rise. **It comes back.**
+
+To every faith on the coast, and to a great many people with no faith at all, this is the plain daily fact of existence: the light [-went out,-]{+goes down into the dark under the world, and it comes back up out of it. Anyone who keeps the sun-round can say where it will rise. Nobody can say why it returns,+} and it was under no obligation [-to return, and it did.-]{+to.+} Nobody has ever been owed a morning. Fifty-eight years of Accord, a few centuries of settlement, and an entire dead pantheon rotting in the sky — and the reprieve has arrived every single time so far.
+
+That is the setting's whole thesis, written into its physics. It is also why the **Low Moons** frighten people at a level below argument. For nine to twelve nights, the only things in the sky that have ever kept their promises are visibly behaving wrong.
+
+@@ -68,7 +74,7 @@ That is the setting's whole thesis, written into its physics. It is also why the
+
+## 🌑 The Problem the Moons Solve
+
+The Great Disk is flat. It has no axial tilt, no [-orbit,-]{+orbit of its own,+} and no [-hemispheres.-]{+hemispheres, and the sun's ring gives every part of it the same half-day of light all year round.+} **There is no mechanism for seasons.** This is a genuine hole, and it has exactly one answer available that doesn't require new cosmology:
+
+**The moons cause the seasons.** They are not lights. They are masses of dead god-flesh, and when they ride low and close they drag — on tide, on weather, on the thin unanchored energy still bleeding out of the wrack buried in the Slack Water. Winter is not a tilt. Winter is **weight**.
+
+@@ -133,6 +139,8 @@ All three moons ride low together when their cycles align: **every 840 days —
+
+`LCM(28, 40, 105) = 840`
+
+{+840 days is also exactly fourteen sun-rounds, so **the first dawn of every Low Moons comes up out of the same quarter of the sky.**+}
+
+The alignment holds for **nine to twelve nights**, during which the effects already in canon apply: predators press, the dead do not stay down, Undertow-touched alchemical stock turns unstable, and **Brine-Fire** becomes something nobody sane keeps indoors. Sailors swear the monstrous peoples outside the walls grow restless too; that is rumour, and the GM's call. *(The Low Moons' switches are in the ruleset, GM Tools; alchemical failure rates and travel hazards are still `needs crunch`.)*
+
+**The important structural property: 30 turns does not divide into 13.** The Low Moons advance four turns through the calendar every cycle. They walk the year.
+@@ -154,7 +162,7 @@ A generation can grow up having only known winter Low Moons and be genuinely unp
+
+| Body | What they compute | Their claim |
+|---|---|---|
+| **[[The Guild of Alchemists\|The Guild of Alchemists]]** | The Low Moons [-tables,-]{+tables and the sun-round,+} reckoned in **days** | They must, for the Brine-Glow and Brine-Fire stock. The tables are their property and they sell [-access-]{+access; navigators buy the sun-round+} |
+| **The [[Council of Five\|Council of Five]]** | The civil year, reckoned in **turns** | Contracts, tolls, writs, tariff dates. The Council's clerks publish the turn-roll |
+| **The Cult of the Zenith** | Nothing — and resents it | Holds that a reckoning is a legal instrument and therefore theirs. Has never been able to make that stick |
+| **The Tidespoken Clergy** | The Drowned Lamp's tide-tables | Dispute the Pale Sister's primacy outright. Every harbour pilot uses Tidespoken tables anyway |
+diff --git a/a/iron and marrow canon tracker.md b/b/iron and marrow canon tracker.md
+index 1c4198e..8e329ac 100644
+--- a/a/iron and marrow canon tracker.md	
++++ b/b/iron and marrow canon tracker.md	
+@@ -14,6 +14,14 @@ Keep entries to one line where possible. This is a lookup tool, not a wiki — l
+
+## 🔁 Retcon log
+
+{+### 2026-12-14 — The sun goes round+}
+{+- **The sun has an orbit** (TheTao). **Reverses** the Coastal Reckoning's "the sun does not move; it stops existing and exists again". It goes round the Disk on one ring: over the Disk by day, under the horizon by night. Dusk and dawn fall everywhere at once, and day and night are always equal.+}
+{+- **The sun-round.** The ring turns, and each sunrise comes up one sixtieth of the way further round the horizon. The sunrise circles the whole horizon in **60 days**. 840 is fourteen sun-rounds, so the first dawn of every Low Moons comes up out of the same quarter. The Guild reckons the sun-round in days; the turn-roll can't give it.+}
+{+- **Kept:** the moons still cause the seasons and keep the calendar; overcast still means lost; no fixed east/west, no grid, no sun-facing land; hours by bell; "It comes back" stands, because nobody can say why it returns.+}
+{+- **Changed:** solar bearings exist for whoever keeps the sun-round; a sundial tells true only when turned to the day of the sun-round. Twarde's and Vaelen's lines updated.+}
+{+- **Ground truth** (TheTao): the sun sets into **the Quiet's Deep** (the Hungry Grave's country), passes **the turn**, and rises out of **the Quiet's Reach** (the Rest's country). The Quiet still does its Sphere-work on the one Creator never Named, and the ring traces the Sphere's shape every sun-round. Celestial Graveyard, Tideways (*The sun's road*, plus a new open question).+}
+{+- The 2026-09-28 reason for the moons' own glow ("the sun ceases to exist at night") is superseded. The ruling stands: the moons glow with their own light.+}
+
+### 2026-11-17 — Kilometres
+- **GM-facing measurements are now in kilometres** (TheTao). That covers the maps (`Maps/The Whispering Coast.html` and the Inkscape base), the distances note's pace table, the Whispering Coast and Austhal scale lines, and the tracker's tables. The 2026-11-13 entry below keeps its miles as history.
+- **In-world, the coast still says *miles*.** Notes in the people's voice keep the word: Valerius's "a mile across", the Foundry Slips' "quarter-mile" rope-walk, Jeerdan Darcy's "three hundred miles of road", the horse's "twenty miles further than you deserve". It's the period word, and nobody on the coast has heard of a kilometre.
+@@ -581,7 +589,7 @@ The exiled royal children founded nothing; they bought asylum in the already-anc
+| Zafira Al Munn | Tuwal Ghorun | The Al Ghorun (she); former skilled slave and Iron-Burl factor who survived the Blessing; Reach-touched | N | The Twelgorn Kingdom; Name Tables #33 | Alive; no file |
+| The Unaging Heir *(name to be set)* | Exiled royal line | Child of the last King who fled at 0 A.A.; a partial Blessing stopped their ageing; claims to be no longer mortal, and so outside the King-Ban | N | The Twelgorn Kingdom | Alive. Palla and Tythius could recognise them on sight |
+| Morgran "Fin" Deep-Draught | Independent — Fenmouth | Dwarf, 112; marsh-guide; hag-made for love of a fey; the stilt-villages still call him Fin | N | Morgran the Abomination.md | Alive. Filename vs header name still differ |
+| Master Cartographer Vaelen | — | Quoted scholar-cartographer mapping a world [-with no solar bearings-]{+where the sunrise circles the horizon+} | — | Epigraphs; Coastal Reckoning | Quote-only |
+| Archmage Vane | — | Practitioner from before living memory; *Archmage* a household vanity title; **Vane's Book**, the most-copied Grimoire, no two copies agree | — | Celestial Graveyard; Lore - Arcana | Quote-only. Identity open |
+| Halgrim the Unburied | Ubaraz (dead) | King of Ubaraz, three centuries dead; barrow above Sleetfall | Y (Bestiary) | Duchy of Stonereach; Playtest A5 | Undead |
+| Pike Ballard | — (Rusty Tankard) | Bare-knuckle fighter; went out after a barrow-wolf at Longbarrow | N | Bestiary epigraph; Lore - Lycanthropes; Name Tables T1 #8 | Unknown |
+@@ -615,7 +623,7 @@ The exiled royal children founded nothing; they bought asylum in the already-anc
+| **The Plumb** *(GM-facing)* | The Creator behind the Domain of Law | Creator of the true line; named the Judge; fought for the Purge and kept its list; its current holds things to their record and takes whatever is not written down | Unknowingly, the Zenith | Celestial Graveyard; The Cult of the Zenith |
+| **The Ebb** *(GM-facing)* | The Creator behind the Domain of Sea & Storms | Creator of the going-out; sided with the Alliance and against the Unmoving; its current moves things on and takes whatever you hold | Unknowingly, the Tidespoken (as the Brine Mother) | Celestial Graveyard; The Tidespoken Clergy |
+| Thalass's Omen | Sea & Storms — Tidespoken | The rogue wave that broke a fleet of the last King's armada at the harbour mouth, in the final year of the Civil War | The Tidespoken Clergy | Religion; The Tidespoken Clergy |
+| The Sun | Corpse of a primary [-Creator-]{+Creator; never Named+} | [-Ceases to exist at night-]{+Goes round the Disk on one ring; dusk+} and [-returns somewhere else; no solar bearings-]{+dawn fall everywhere at once; the sunrise circles the horizon in 60 days (**the sun-round**). **GM:** sets into the Quiet's Deep, passes the turn, rises out of the Quiet's Reach+} | — | Celestial Graveyard; Coastal Reckoning |
+| The Pale Sister (Nyssaria) · The Drowned Lamp (Ossuel) · The Slow Wound (Cassivar) | Moon-corpses; 28 / 40 / 105-day cycles; **their own glow** | Set the calendar, the tides and the Low Moons respectively; winter is their weight | — | Coastal Reckoning |
+| **The Three Shares** *(GM-facing)* | How every Great Named was split at the Shattering | Reach share (hope, its Reach) · Undertow share (fear, its Deep) · current (the Domain, its Run) | — | Celestial Graveyard (**NEW**) |
+| **The Going-Out** *(GM-facing)* | The passage of the dead | The Bastion's line → the Ebb's ferry (the Unmoving pulls back) → the Plumb's measure → the Quiet's turn → Reach or Undertow. The Mother and the Two-Faced interfere | — | Celestial Graveyard (**NEW**) |
+@@ -733,6 +741,7 @@ The exiled royal children founded nothing; they bought asylum in the already-anc
+| Debt-Bond · Bond of Service | The coast's indenture instruments: debt converted to service · a term contract of service to a Landed patron | Law | — |
+| A.A. / turns / the Unwritten Day | Dating after the Accord; 13 × 28-day turns + one day outside the year | Coastal Reckoning | — |
+| The Low Moons | All three moons low every 840 days, for 9–12 nights; they "walk the year" | Coastal Reckoning; Celestial Graveyard | Switches statted (ruleset, 2026-10-11); hazards still `needs crunch` |
+{+| The sun-round · the day of the sun-round | The sunrise's 60-day circuit of the horizon · a day's place in it. Kept by navigators and the Guild | Coastal Reckoning | — |+}
+| Winter Moons / the Opening / High Turns / Draw-Down | The four seasons | Coastal Reckoning | — |
+| Lastwater · Toll Amnesty · First Keel · Contract Bell | Water-price day · the Unwritten Day's unavoidable "mercy" · spring opener · countdown | Coastal Reckoning; Name Tables | — |
+| The Powder Edict | Fifth Edict of Armament; powder licensed by the Guild | Law | Flag for the rules side |
